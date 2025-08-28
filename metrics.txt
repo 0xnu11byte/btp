@@ -1,2 +1,2 @@
-Layer Error Rate (LER): 51.69%
-F1 Score: 40.10%
+Layer Error Rate (LER): 51.38%
+F1 Score: 43.43%
