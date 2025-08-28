@@ -1,0 +1,1630 @@
+[
+  {
+    "id": "model_01",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_02",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_03",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "relu" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_04",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_05",
+    "layers": [
+      { "type": "mobilenet" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_06",
+    "layers": [
+      { "type": "conv" },
+      { "type": "tanh" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "sigmoid" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_07",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "dropout" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "dropout" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_08",
+    "layers": [
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_09",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_10",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_11",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_12",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_13",
+    "layers": [
+      { "type": "mobilenet" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_14",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_15",
+    "layers": [
+      { "type": "conv" },
+      { "type": "tanh" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "relu" },
+      { "type": "fc" },
+      { "type": "sigmoid" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_16",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "lstm" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_17",
+    "layers": [
+      { "type": "gru" },
+      { "type": "relu" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_18",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "dropout" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_19",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "dropout" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_20",
+    "layers": [
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_21",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_22",
+    "layers": [
+      { "type": "mobilenet" },
+      { "type": "relu" },
+      { "type": "batchnorm" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "relu" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_23",
+    "layers": [
+      { "type": "conv" },
+      { "type": "tanh" },
+      { "type": "pool" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_24",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "fc" },
+      { "type": "sigmoid" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_25",
+    "layers": [
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_26",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "relu" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_27",
+    "layers": [
+      { "type": "gru" },
+      { "type": "relu" },
+      { "type": "fc" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_28",
+    "layers": [
+      { "type": "lstm" },
+      { "type": "relu" },
+      { "type": "fc" },
+      { "type": "relu" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_29",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "dropout" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_30",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "sigmoid" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_31",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "dropout" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_32",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_33",
+    "layers": [
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_34",
+    "layers": [
+      { "type": "mobilenet" },
+      { "type": "relu" },
+      { "type": "batchnorm" },
+      { "type": "pool" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_35",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_36",
+    "layers": [
+      { "type": "fc" },
+      { "type": "relu" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "relu" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_37",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "lstm" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_38",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_39",
+    "layers": [
+      { "type": "gru" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "relu" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_40",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "dropout" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_41",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_42",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "dropout" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_43",
+    "layers": [
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_44",
+    "layers": [
+      { "type": "mobilenet" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "relu" },
+      { "type": "dropout" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_45",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_46",
+    "layers": [
+      { "type": "fc" },
+      { "type": "relu" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "relu" },
+      { "type": "fc" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_47",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "lstm" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_48",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "fc" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_49",
+    "layers": [
+      { "type": "gru" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "relu" },
+      { "type": "fc" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_50",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "dropout" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_51",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "batchnorm" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_52",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_53",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_54",
+    "layers": [
+      { "type": "conv" },
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_55",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "batchnorm" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_56",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_57",
+    "layers": [
+      { "type": "conv" },
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_58",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "dropout" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_59",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_60",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "batchnorm" },
+      { "type": "fc" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_61",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "dropout" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_62",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_63",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_64",
+    "layers": [
+      { "type": "conv" },
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_65",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "batchnorm" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_66",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_67",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "dropout" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_68",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_69",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_70",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_71",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_72",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "dropout" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_73",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "depthwise" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_74",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_75",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "dropout" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_76",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_77",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_78",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "dropout" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_79",
+    "layers": [
+      { "type": "conv" },
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_80",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_81",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "batchnorm" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_82",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "dropout" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_83",
+    "layers": [
+      { "type": "conv" },
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_84",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_85",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "dropout" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_86",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_87",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_88",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "dropout" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_89",
+    "layers": [
+      { "type": "conv" },
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_90",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_91",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "batchnorm" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_92",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_93",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_94",
+    "layers": [
+      { "type": "conv" },
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_95",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "batchnorm" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_96",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_97",
+    "layers": [
+      { "type": "conv" },
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_98",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "dropout" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_99",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_100",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_101",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "dropout" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_102",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "depthwise" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_103",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_104",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "dropout" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_105",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_106",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_107",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "dropout" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_108",
+    "layers": [
+      { "type": "conv" },
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_109",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_110",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "batchnorm" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_111",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "dropout" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_112",
+    "layers": [
+      { "type": "conv" },
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_113",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_114",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "dropout" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_115",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "flatten" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_116",
+    "layers": [
+      { "type": "conv" },
+      { "type": "batchnorm" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_117",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "dropout" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_118",
+    "layers": [
+      { "type": "conv" },
+      { "type": "depthwise" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_119",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "residual" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  },
+  {
+    "id": "model_120",
+    "layers": [
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "batchnorm" },
+      { "type": "conv" },
+      { "type": "relu" },
+      { "type": "pool" },
+      { "type": "fc" },
+      { "type": "softmax" }
+    ]
+  }
+]

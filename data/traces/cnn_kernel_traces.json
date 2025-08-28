@@ -1,0 +1,3147 @@
+[
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.007,
+      "duration": 0.007
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.007,
+      "end_time": 0.01385,
+      "duration": 0.00685
+    },
+    {
+      "kernel": "pool_kernel_2",
+      "op": "pool",
+      "start_time": 0.01385,
+      "end_time": 0.01572,
+      "duration": 0.00187
+    },
+    {
+      "kernel": "conv_kernel_3",
+      "op": "conv",
+      "start_time": 0.01572,
+      "end_time": 0.02512,
+      "duration": 0.0094
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.02512,
+      "end_time": 0.02786,
+      "duration": 0.00274
+    },
+    {
+      "kernel": "pool_kernel_5",
+      "op": "pool",
+      "start_time": 0.02786,
+      "end_time": 0.03463,
+      "duration": 0.00677
+    },
+    {
+      "kernel": "flatten_kernel_6",
+      "op": "flatten",
+      "start_time": 0.03463,
+      "end_time": 0.03854,
+      "duration": 0.00391
+    },
+    {
+      "kernel": "fc_kernel_7",
+      "op": "fc",
+      "start_time": 0.03854,
+      "end_time": 0.04264,
+      "duration": 0.0041
+    },
+    {
+      "kernel": "softmax_kernel_8",
+      "op": "softmax",
+      "start_time": 0.04264,
+      "end_time": 0.05102,
+      "duration": 0.00838
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.0073,
+      "duration": 0.0073
+    },
+    {
+      "kernel": "batchnorm_kernel_1",
+      "op": "batchnorm",
+      "start_time": 0.0073,
+      "end_time": 0.01023,
+      "duration": 0.00293
+    },
+    {
+      "kernel": "relu_kernel_2",
+      "op": "relu",
+      "start_time": 0.01023,
+      "end_time": 0.01932,
+      "duration": 0.00909
+    },
+    {
+      "kernel": "conv_kernel_3",
+      "op": "conv",
+      "start_time": 0.01932,
+      "end_time": 0.02252,
+      "duration": 0.0032
+    },
+    {
+      "kernel": "batchnorm_kernel_4",
+      "op": "batchnorm",
+      "start_time": 0.02252,
+      "end_time": 0.02597,
+      "duration": 0.00345
+    },
+    {
+      "kernel": "relu_kernel_5",
+      "op": "relu",
+      "start_time": 0.02597,
+      "end_time": 0.02862,
+      "duration": 0.00265
+    },
+    {
+      "kernel": "pool_kernel_6",
+      "op": "pool",
+      "start_time": 0.02862,
+      "end_time": 0.03546,
+      "duration": 0.00684
+    },
+    {
+      "kernel": "flatten_kernel_7",
+      "op": "flatten",
+      "start_time": 0.03546,
+      "end_time": 0.04425,
+      "duration": 0.00879
+    },
+    {
+      "kernel": "fc_kernel_8",
+      "op": "fc",
+      "start_time": 0.04425,
+      "end_time": 0.05089,
+      "duration": 0.00664
+    },
+    {
+      "kernel": "softmax_kernel_9",
+      "op": "softmax",
+      "start_time": 0.05089,
+      "end_time": 0.05745,
+      "duration": 0.00656
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00607,
+      "duration": 0.00607
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00607,
+      "end_time": 0.0086,
+      "duration": 0.00253
+    },
+    {
+      "kernel": "pool_kernel_2",
+      "op": "pool",
+      "start_time": 0.0086,
+      "end_time": 0.01046,
+      "duration": 0.00186
+    },
+    {
+      "kernel": "fc_kernel_3",
+      "op": "fc",
+      "start_time": 0.01046,
+      "end_time": 0.01804,
+      "duration": 0.00758
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.01804,
+      "end_time": 0.0255,
+      "duration": 0.00746
+    },
+    {
+      "kernel": "fc_kernel_5",
+      "op": "fc",
+      "start_time": 0.0255,
+      "end_time": 0.02757,
+      "duration": 0.00207
+    },
+    {
+      "kernel": "softmax_kernel_6",
+      "op": "softmax",
+      "start_time": 0.02757,
+      "end_time": 0.03672,
+      "duration": 0.00915
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00568,
+      "duration": 0.00568
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00568,
+      "end_time": 0.00903,
+      "duration": 0.00335
+    },
+    {
+      "kernel": "residual_kernel_2",
+      "op": "residual",
+      "start_time": 0.00903,
+      "end_time": 0.01343,
+      "duration": 0.0044
+    },
+    {
+      "kernel": "conv_kernel_3",
+      "op": "conv",
+      "start_time": 0.01343,
+      "end_time": 0.01786,
+      "duration": 0.00443
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.01786,
+      "end_time": 0.02667,
+      "duration": 0.00881
+    },
+    {
+      "kernel": "residual_kernel_5",
+      "op": "residual",
+      "start_time": 0.02667,
+      "end_time": 0.02796,
+      "duration": 0.00129
+    },
+    {
+      "kernel": "pool_kernel_6",
+      "op": "pool",
+      "start_time": 0.02796,
+      "end_time": 0.03328,
+      "duration": 0.00532
+    },
+    {
+      "kernel": "fc_kernel_7",
+      "op": "fc",
+      "start_time": 0.03328,
+      "end_time": 0.04263,
+      "duration": 0.00935
+    },
+    {
+      "kernel": "softmax_kernel_8",
+      "op": "softmax",
+      "start_time": 0.04263,
+      "end_time": 0.04411,
+      "duration": 0.00148
+    }
+  ],
+  [
+    {
+      "kernel": "mobilenet_kernel_0",
+      "op": "mobilenet",
+      "start_time": 0.0,
+      "end_time": 0.00206,
+      "duration": 0.00206
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00206,
+      "end_time": 0.01069,
+      "duration": 0.00863
+    },
+    {
+      "kernel": "pool_kernel_2",
+      "op": "pool",
+      "start_time": 0.01069,
+      "end_time": 0.01622,
+      "duration": 0.00553
+    },
+    {
+      "kernel": "flatten_kernel_3",
+      "op": "flatten",
+      "start_time": 0.01622,
+      "end_time": 0.02327,
+      "duration": 0.00705
+    },
+    {
+      "kernel": "fc_kernel_4",
+      "op": "fc",
+      "start_time": 0.02327,
+      "end_time": 0.02762,
+      "duration": 0.00435
+    },
+    {
+      "kernel": "softmax_kernel_5",
+      "op": "softmax",
+      "start_time": 0.02762,
+      "end_time": 0.03661,
+      "duration": 0.00899
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00442,
+      "duration": 0.00442
+    },
+    {
+      "kernel": "tanh_kernel_1",
+      "op": "tanh",
+      "start_time": 0.00442,
+      "end_time": 0.01072,
+      "duration": 0.0063
+    },
+    {
+      "kernel": "pool_kernel_2",
+      "op": "pool",
+      "start_time": 0.01072,
+      "end_time": 0.01646,
+      "duration": 0.00574
+    },
+    {
+      "kernel": "fc_kernel_3",
+      "op": "fc",
+      "start_time": 0.01646,
+      "end_time": 0.02615,
+      "duration": 0.00969
+    },
+    {
+      "kernel": "sigmoid_kernel_4",
+      "op": "sigmoid",
+      "start_time": 0.02615,
+      "end_time": 0.03023,
+      "duration": 0.00408
+    },
+    {
+      "kernel": "fc_kernel_5",
+      "op": "fc",
+      "start_time": 0.03023,
+      "end_time": 0.032,
+      "duration": 0.00177
+    },
+    {
+      "kernel": "softmax_kernel_6",
+      "op": "softmax",
+      "start_time": 0.032,
+      "end_time": 0.03431,
+      "duration": 0.00231
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00438,
+      "duration": 0.00438
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00438,
+      "end_time": 0.0137,
+      "duration": 0.00932
+    },
+    {
+      "kernel": "dropout_kernel_2",
+      "op": "dropout",
+      "start_time": 0.0137,
+      "end_time": 0.01788,
+      "duration": 0.00418
+    },
+    {
+      "kernel": "conv_kernel_3",
+      "op": "conv",
+      "start_time": 0.01788,
+      "end_time": 0.02009,
+      "duration": 0.00221
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.02009,
+      "end_time": 0.02552,
+      "duration": 0.00543
+    },
+    {
+      "kernel": "dropout_kernel_5",
+      "op": "dropout",
+      "start_time": 0.02552,
+      "end_time": 0.0299,
+      "duration": 0.00438
+    },
+    {
+      "kernel": "pool_kernel_6",
+      "op": "pool",
+      "start_time": 0.0299,
+      "end_time": 0.03347,
+      "duration": 0.00357
+    },
+    {
+      "kernel": "fc_kernel_7",
+      "op": "fc",
+      "start_time": 0.03347,
+      "end_time": 0.04215,
+      "duration": 0.00868
+    },
+    {
+      "kernel": "softmax_kernel_8",
+      "op": "softmax",
+      "start_time": 0.04215,
+      "end_time": 0.04351,
+      "duration": 0.00136
+    }
+  ],
+  [
+    {
+      "kernel": "depthwise_kernel_0",
+      "op": "depthwise",
+      "start_time": 0.0,
+      "end_time": 0.00612,
+      "duration": 0.00612
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00612,
+      "end_time": 0.0105,
+      "duration": 0.00438
+    },
+    {
+      "kernel": "pool_kernel_2",
+      "op": "pool",
+      "start_time": 0.0105,
+      "end_time": 0.01581,
+      "duration": 0.00531
+    },
+    {
+      "kernel": "flatten_kernel_3",
+      "op": "flatten",
+      "start_time": 0.01581,
+      "end_time": 0.01967,
+      "duration": 0.00386
+    },
+    {
+      "kernel": "fc_kernel_4",
+      "op": "fc",
+      "start_time": 0.01967,
+      "end_time": 0.02427,
+      "duration": 0.0046
+    },
+    {
+      "kernel": "softmax_kernel_5",
+      "op": "softmax",
+      "start_time": 0.02427,
+      "end_time": 0.02745,
+      "duration": 0.00318
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00913,
+      "duration": 0.00913
+    },
+    {
+      "kernel": "batchnorm_kernel_1",
+      "op": "batchnorm",
+      "start_time": 0.00913,
+      "end_time": 0.018,
+      "duration": 0.00887
+    },
+    {
+      "kernel": "relu_kernel_2",
+      "op": "relu",
+      "start_time": 0.018,
+      "end_time": 0.02776,
+      "duration": 0.00976
+    },
+    {
+      "kernel": "depthwise_kernel_3",
+      "op": "depthwise",
+      "start_time": 0.02776,
+      "end_time": 0.03649,
+      "duration": 0.00873
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.03649,
+      "end_time": 0.0387,
+      "duration": 0.00221
+    },
+    {
+      "kernel": "pool_kernel_5",
+      "op": "pool",
+      "start_time": 0.0387,
+      "end_time": 0.0401,
+      "duration": 0.0014
+    },
+    {
+      "kernel": "flatten_kernel_6",
+      "op": "flatten",
+      "start_time": 0.0401,
+      "end_time": 0.044,
+      "duration": 0.0039
+    },
+    {
+      "kernel": "fc_kernel_7",
+      "op": "fc",
+      "start_time": 0.044,
+      "end_time": 0.05242,
+      "duration": 0.00842
+    },
+    {
+      "kernel": "softmax_kernel_8",
+      "op": "softmax",
+      "start_time": 0.05242,
+      "end_time": 0.05565,
+      "duration": 0.00323
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00629,
+      "duration": 0.00629
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00629,
+      "end_time": 0.00729,
+      "duration": 0.001
+    },
+    {
+      "kernel": "conv_kernel_2",
+      "op": "conv",
+      "start_time": 0.00729,
+      "end_time": 0.01208,
+      "duration": 0.00479
+    },
+    {
+      "kernel": "relu_kernel_3",
+      "op": "relu",
+      "start_time": 0.01208,
+      "end_time": 0.01363,
+      "duration": 0.00155
+    },
+    {
+      "kernel": "pool_kernel_4",
+      "op": "pool",
+      "start_time": 0.01363,
+      "end_time": 0.02085,
+      "duration": 0.00722
+    },
+    {
+      "kernel": "conv_kernel_5",
+      "op": "conv",
+      "start_time": 0.02085,
+      "end_time": 0.02477,
+      "duration": 0.00392
+    },
+    {
+      "kernel": "relu_kernel_6",
+      "op": "relu",
+      "start_time": 0.02477,
+      "end_time": 0.03027,
+      "duration": 0.0055
+    },
+    {
+      "kernel": "fc_kernel_7",
+      "op": "fc",
+      "start_time": 0.03027,
+      "end_time": 0.03546,
+      "duration": 0.00519
+    },
+    {
+      "kernel": "softmax_kernel_8",
+      "op": "softmax",
+      "start_time": 0.03546,
+      "end_time": 0.04527,
+      "duration": 0.00981
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00324,
+      "duration": 0.00324
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00324,
+      "end_time": 0.00748,
+      "duration": 0.00424
+    },
+    {
+      "kernel": "conv_kernel_2",
+      "op": "conv",
+      "start_time": 0.00748,
+      "end_time": 0.01017,
+      "duration": 0.00269
+    },
+    {
+      "kernel": "batchnorm_kernel_3",
+      "op": "batchnorm",
+      "start_time": 0.01017,
+      "end_time": 0.01412,
+      "duration": 0.00395
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.01412,
+      "end_time": 0.01836,
+      "duration": 0.00424
+    },
+    {
+      "kernel": "pool_kernel_5",
+      "op": "pool",
+      "start_time": 0.01836,
+      "end_time": 0.02503,
+      "duration": 0.00667
+    },
+    {
+      "kernel": "flatten_kernel_6",
+      "op": "flatten",
+      "start_time": 0.02503,
+      "end_time": 0.03096,
+      "duration": 0.00593
+    },
+    {
+      "kernel": "fc_kernel_7",
+      "op": "fc",
+      "start_time": 0.03096,
+      "end_time": 0.03981,
+      "duration": 0.00885
+    },
+    {
+      "kernel": "fc_kernel_8",
+      "op": "fc",
+      "start_time": 0.03981,
+      "end_time": 0.04698,
+      "duration": 0.00717
+    },
+    {
+      "kernel": "softmax_kernel_9",
+      "op": "softmax",
+      "start_time": 0.04698,
+      "end_time": 0.0487,
+      "duration": 0.00172
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00878,
+      "duration": 0.00878
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00878,
+      "end_time": 0.01233,
+      "duration": 0.00355
+    },
+    {
+      "kernel": "residual_kernel_2",
+      "op": "residual",
+      "start_time": 0.01233,
+      "end_time": 0.02192,
+      "duration": 0.00959
+    },
+    {
+      "kernel": "conv_kernel_3",
+      "op": "conv",
+      "start_time": 0.02192,
+      "end_time": 0.03159,
+      "duration": 0.00967
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.03159,
+      "end_time": 0.03783,
+      "duration": 0.00624
+    },
+    {
+      "kernel": "residual_kernel_5",
+      "op": "residual",
+      "start_time": 0.03783,
+      "end_time": 0.04629,
+      "duration": 0.00846
+    },
+    {
+      "kernel": "dropout_kernel_6",
+      "op": "dropout",
+      "start_time": 0.04629,
+      "end_time": 0.04986,
+      "duration": 0.00357
+    },
+    {
+      "kernel": "fc_kernel_7",
+      "op": "fc",
+      "start_time": 0.04986,
+      "end_time": 0.05583,
+      "duration": 0.00597
+    },
+    {
+      "kernel": "softmax_kernel_8",
+      "op": "softmax",
+      "start_time": 0.05583,
+      "end_time": 0.06465,
+      "duration": 0.00882
+    }
+  ],
+  [
+    {
+      "kernel": "mobilenet_kernel_0",
+      "op": "mobilenet",
+      "start_time": 0.0,
+      "end_time": 0.00319,
+      "duration": 0.00319
+    },
+    {
+      "kernel": "batchnorm_kernel_1",
+      "op": "batchnorm",
+      "start_time": 0.00319,
+      "end_time": 0.00488,
+      "duration": 0.00169
+    },
+    {
+      "kernel": "relu_kernel_2",
+      "op": "relu",
+      "start_time": 0.00488,
+      "end_time": 0.01046,
+      "duration": 0.00558
+    },
+    {
+      "kernel": "pool_kernel_3",
+      "op": "pool",
+      "start_time": 0.01046,
+      "end_time": 0.01696,
+      "duration": 0.0065
+    },
+    {
+      "kernel": "fc_kernel_4",
+      "op": "fc",
+      "start_time": 0.01696,
+      "end_time": 0.02624,
+      "duration": 0.00928
+    },
+    {
+      "kernel": "dropout_kernel_5",
+      "op": "dropout",
+      "start_time": 0.02624,
+      "end_time": 0.03202,
+      "duration": 0.00578
+    },
+    {
+      "kernel": "fc_kernel_6",
+      "op": "fc",
+      "start_time": 0.03202,
+      "end_time": 0.03664,
+      "duration": 0.00462
+    },
+    {
+      "kernel": "softmax_kernel_7",
+      "op": "softmax",
+      "start_time": 0.03664,
+      "end_time": 0.04605,
+      "duration": 0.00941
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.0029,
+      "duration": 0.0029
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.0029,
+      "end_time": 0.01253,
+      "duration": 0.00963
+    },
+    {
+      "kernel": "depthwise_kernel_2",
+      "op": "depthwise",
+      "start_time": 0.01253,
+      "end_time": 0.01623,
+      "duration": 0.0037
+    },
+    {
+      "kernel": "relu_kernel_3",
+      "op": "relu",
+      "start_time": 0.01623,
+      "end_time": 0.02588,
+      "duration": 0.00965
+    },
+    {
+      "kernel": "pool_kernel_4",
+      "op": "pool",
+      "start_time": 0.02588,
+      "end_time": 0.02932,
+      "duration": 0.00344
+    },
+    {
+      "kernel": "conv_kernel_5",
+      "op": "conv",
+      "start_time": 0.02932,
+      "end_time": 0.03364,
+      "duration": 0.00432
+    },
+    {
+      "kernel": "relu_kernel_6",
+      "op": "relu",
+      "start_time": 0.03364,
+      "end_time": 0.0398,
+      "duration": 0.00616
+    },
+    {
+      "kernel": "fc_kernel_7",
+      "op": "fc",
+      "start_time": 0.0398,
+      "end_time": 0.04979,
+      "duration": 0.00999
+    },
+    {
+      "kernel": "softmax_kernel_8",
+      "op": "softmax",
+      "start_time": 0.04979,
+      "end_time": 0.05203,
+      "duration": 0.00224
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00302,
+      "duration": 0.00302
+    },
+    {
+      "kernel": "tanh_kernel_1",
+      "op": "tanh",
+      "start_time": 0.00302,
+      "end_time": 0.0089,
+      "duration": 0.00588
+    },
+    {
+      "kernel": "pool_kernel_2",
+      "op": "pool",
+      "start_time": 0.0089,
+      "end_time": 0.01607,
+      "duration": 0.00717
+    },
+    {
+      "kernel": "fc_kernel_3",
+      "op": "fc",
+      "start_time": 0.01607,
+      "end_time": 0.0231,
+      "duration": 0.00703
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.0231,
+      "end_time": 0.02612,
+      "duration": 0.00302
+    },
+    {
+      "kernel": "fc_kernel_5",
+      "op": "fc",
+      "start_time": 0.02612,
+      "end_time": 0.03125,
+      "duration": 0.00513
+    },
+    {
+      "kernel": "sigmoid_kernel_6",
+      "op": "sigmoid",
+      "start_time": 0.03125,
+      "end_time": 0.03711,
+      "duration": 0.00586
+    },
+    {
+      "kernel": "softmax_kernel_7",
+      "op": "softmax",
+      "start_time": 0.03711,
+      "end_time": 0.04082,
+      "duration": 0.00371
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00941,
+      "duration": 0.00941
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00941,
+      "end_time": 0.01339,
+      "duration": 0.00398
+    },
+    {
+      "kernel": "pool_kernel_2",
+      "op": "pool",
+      "start_time": 0.01339,
+      "end_time": 0.02109,
+      "duration": 0.0077
+    },
+    {
+      "kernel": "flatten_kernel_3",
+      "op": "flatten",
+      "start_time": 0.02109,
+      "end_time": 0.02462,
+      "duration": 0.00353
+    },
+    {
+      "kernel": "lstm_kernel_4",
+      "op": "lstm",
+      "start_time": 0.02462,
+      "end_time": 0.03362,
+      "duration": 0.009
+    },
+    {
+      "kernel": "fc_kernel_5",
+      "op": "fc",
+      "start_time": 0.03362,
+      "end_time": 0.03495,
+      "duration": 0.00133
+    },
+    {
+      "kernel": "softmax_kernel_6",
+      "op": "softmax",
+      "start_time": 0.03495,
+      "end_time": 0.04269,
+      "duration": 0.00774
+    }
+  ],
+  [
+    {
+      "kernel": "gru_kernel_0",
+      "op": "gru",
+      "start_time": 0.0,
+      "end_time": 0.002,
+      "duration": 0.002
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.002,
+      "end_time": 0.0078,
+      "duration": 0.0058
+    },
+    {
+      "kernel": "dropout_kernel_2",
+      "op": "dropout",
+      "start_time": 0.0078,
+      "end_time": 0.01202,
+      "duration": 0.00422
+    },
+    {
+      "kernel": "fc_kernel_3",
+      "op": "fc",
+      "start_time": 0.01202,
+      "end_time": 0.01814,
+      "duration": 0.00612
+    },
+    {
+      "kernel": "fc_kernel_4",
+      "op": "fc",
+      "start_time": 0.01814,
+      "end_time": 0.01992,
+      "duration": 0.00178
+    },
+    {
+      "kernel": "softmax_kernel_5",
+      "op": "softmax",
+      "start_time": 0.01992,
+      "end_time": 0.02766,
+      "duration": 0.00774
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00763,
+      "duration": 0.00763
+    },
+    {
+      "kernel": "batchnorm_kernel_1",
+      "op": "batchnorm",
+      "start_time": 0.00763,
+      "end_time": 0.01556,
+      "duration": 0.00793
+    },
+    {
+      "kernel": "relu_kernel_2",
+      "op": "relu",
+      "start_time": 0.01556,
+      "end_time": 0.02252,
+      "duration": 0.00696
+    },
+    {
+      "kernel": "conv_kernel_3",
+      "op": "conv",
+      "start_time": 0.02252,
+      "end_time": 0.02787,
+      "duration": 0.00535
+    },
+    {
+      "kernel": "dropout_kernel_4",
+      "op": "dropout",
+      "start_time": 0.02787,
+      "end_time": 0.03274,
+      "duration": 0.00487
+    },
+    {
+      "kernel": "relu_kernel_5",
+      "op": "relu",
+      "start_time": 0.03274,
+      "end_time": 0.03882,
+      "duration": 0.00608
+    },
+    {
+      "kernel": "pool_kernel_6",
+      "op": "pool",
+      "start_time": 0.03882,
+      "end_time": 0.04234,
+      "duration": 0.00352
+    },
+    {
+      "kernel": "fc_kernel_7",
+      "op": "fc",
+      "start_time": 0.04234,
+      "end_time": 0.04567,
+      "duration": 0.00333
+    },
+    {
+      "kernel": "softmax_kernel_8",
+      "op": "softmax",
+      "start_time": 0.04567,
+      "end_time": 0.05214,
+      "duration": 0.00647
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00769,
+      "duration": 0.00769
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00769,
+      "end_time": 0.0171,
+      "duration": 0.00941
+    },
+    {
+      "kernel": "pool_kernel_2",
+      "op": "pool",
+      "start_time": 0.0171,
+      "end_time": 0.02199,
+      "duration": 0.00489
+    },
+    {
+      "kernel": "conv_kernel_3",
+      "op": "conv",
+      "start_time": 0.02199,
+      "end_time": 0.02623,
+      "duration": 0.00424
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.02623,
+      "end_time": 0.03223,
+      "duration": 0.006
+    },
+    {
+      "kernel": "pool_kernel_5",
+      "op": "pool",
+      "start_time": 0.03223,
+      "end_time": 0.03421,
+      "duration": 0.00198
+    },
+    {
+      "kernel": "fc_kernel_6",
+      "op": "fc",
+      "start_time": 0.03421,
+      "end_time": 0.04126,
+      "duration": 0.00705
+    },
+    {
+      "kernel": "dropout_kernel_7",
+      "op": "dropout",
+      "start_time": 0.04126,
+      "end_time": 0.05005,
+      "duration": 0.00879
+    },
+    {
+      "kernel": "softmax_kernel_8",
+      "op": "softmax",
+      "start_time": 0.05005,
+      "end_time": 0.05415,
+      "duration": 0.0041
+    }
+  ],
+  [
+    {
+      "kernel": "depthwise_kernel_0",
+      "op": "depthwise",
+      "start_time": 0.0,
+      "end_time": 0.00999,
+      "duration": 0.00999
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00999,
+      "end_time": 0.01677,
+      "duration": 0.00678
+    },
+    {
+      "kernel": "residual_kernel_2",
+      "op": "residual",
+      "start_time": 0.01677,
+      "end_time": 0.0216,
+      "duration": 0.00483
+    },
+    {
+      "kernel": "conv_kernel_3",
+      "op": "conv",
+      "start_time": 0.0216,
+      "end_time": 0.02482,
+      "duration": 0.00322
+    },
+    {
+      "kernel": "batchnorm_kernel_4",
+      "op": "batchnorm",
+      "start_time": 0.02482,
+      "end_time": 0.03461,
+      "duration": 0.00979
+    },
+    {
+      "kernel": "relu_kernel_5",
+      "op": "relu",
+      "start_time": 0.03461,
+      "end_time": 0.03648,
+      "duration": 0.00187
+    },
+    {
+      "kernel": "fc_kernel_6",
+      "op": "fc",
+      "start_time": 0.03648,
+      "end_time": 0.03986,
+      "duration": 0.00338
+    },
+    {
+      "kernel": "softmax_kernel_7",
+      "op": "softmax",
+      "start_time": 0.03986,
+      "end_time": 0.04851,
+      "duration": 0.00865
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00601,
+      "duration": 0.00601
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00601,
+      "end_time": 0.0089,
+      "duration": 0.00289
+    },
+    {
+      "kernel": "conv_kernel_2",
+      "op": "conv",
+      "start_time": 0.0089,
+      "end_time": 0.01292,
+      "duration": 0.00402
+    },
+    {
+      "kernel": "relu_kernel_3",
+      "op": "relu",
+      "start_time": 0.01292,
+      "end_time": 0.01881,
+      "duration": 0.00589
+    },
+    {
+      "kernel": "pool_kernel_4",
+      "op": "pool",
+      "start_time": 0.01881,
+      "end_time": 0.02153,
+      "duration": 0.00272
+    },
+    {
+      "kernel": "dropout_kernel_5",
+      "op": "dropout",
+      "start_time": 0.02153,
+      "end_time": 0.02645,
+      "duration": 0.00492
+    },
+    {
+      "kernel": "fc_kernel_6",
+      "op": "fc",
+      "start_time": 0.02645,
+      "end_time": 0.03406,
+      "duration": 0.00761
+    },
+    {
+      "kernel": "fc_kernel_7",
+      "op": "fc",
+      "start_time": 0.03406,
+      "end_time": 0.04405,
+      "duration": 0.00999
+    },
+    {
+      "kernel": "softmax_kernel_8",
+      "op": "softmax",
+      "start_time": 0.04405,
+      "end_time": 0.05338,
+      "duration": 0.00933
+    }
+  ],
+  [
+    {
+      "kernel": "mobilenet_kernel_0",
+      "op": "mobilenet",
+      "start_time": 0.0,
+      "end_time": 0.0093,
+      "duration": 0.0093
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.0093,
+      "end_time": 0.01551,
+      "duration": 0.00621
+    },
+    {
+      "kernel": "batchnorm_kernel_2",
+      "op": "batchnorm",
+      "start_time": 0.01551,
+      "end_time": 0.02101,
+      "duration": 0.0055
+    },
+    {
+      "kernel": "pool_kernel_3",
+      "op": "pool",
+      "start_time": 0.02101,
+      "end_time": 0.0282,
+      "duration": 0.00719
+    },
+    {
+      "kernel": "fc_kernel_4",
+      "op": "fc",
+      "start_time": 0.0282,
+      "end_time": 0.03349,
+      "duration": 0.00529
+    },
+    {
+      "kernel": "relu_kernel_5",
+      "op": "relu",
+      "start_time": 0.03349,
+      "end_time": 0.03643,
+      "duration": 0.00294
+    },
+    {
+      "kernel": "softmax_kernel_6",
+      "op": "softmax",
+      "start_time": 0.03643,
+      "end_time": 0.0437,
+      "duration": 0.00727
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00208,
+      "duration": 0.00208
+    },
+    {
+      "kernel": "tanh_kernel_1",
+      "op": "tanh",
+      "start_time": 0.00208,
+      "end_time": 0.00886,
+      "duration": 0.00678
+    },
+    {
+      "kernel": "pool_kernel_2",
+      "op": "pool",
+      "start_time": 0.00886,
+      "end_time": 0.01559,
+      "duration": 0.00673
+    },
+    {
+      "kernel": "conv_kernel_3",
+      "op": "conv",
+      "start_time": 0.01559,
+      "end_time": 0.02328,
+      "duration": 0.00769
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.02328,
+      "end_time": 0.03062,
+      "duration": 0.00734
+    },
+    {
+      "kernel": "flatten_kernel_5",
+      "op": "flatten",
+      "start_time": 0.03062,
+      "end_time": 0.03417,
+      "duration": 0.00355
+    },
+    {
+      "kernel": "fc_kernel_6",
+      "op": "fc",
+      "start_time": 0.03417,
+      "end_time": 0.03919,
+      "duration": 0.00502
+    },
+    {
+      "kernel": "softmax_kernel_7",
+      "op": "softmax",
+      "start_time": 0.03919,
+      "end_time": 0.0489,
+      "duration": 0.00971
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.0023,
+      "duration": 0.0023
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.0023,
+      "end_time": 0.00485,
+      "duration": 0.00255
+    },
+    {
+      "kernel": "residual_kernel_2",
+      "op": "residual",
+      "start_time": 0.00485,
+      "end_time": 0.00671,
+      "duration": 0.00186
+    },
+    {
+      "kernel": "conv_kernel_3",
+      "op": "conv",
+      "start_time": 0.00671,
+      "end_time": 0.01076,
+      "duration": 0.00405
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.01076,
+      "end_time": 0.01935,
+      "duration": 0.00859
+    },
+    {
+      "kernel": "residual_kernel_5",
+      "op": "residual",
+      "start_time": 0.01935,
+      "end_time": 0.02154,
+      "duration": 0.00219
+    },
+    {
+      "kernel": "fc_kernel_6",
+      "op": "fc",
+      "start_time": 0.02154,
+      "end_time": 0.0228,
+      "duration": 0.00126
+    },
+    {
+      "kernel": "sigmoid_kernel_7",
+      "op": "sigmoid",
+      "start_time": 0.0228,
+      "end_time": 0.03204,
+      "duration": 0.00924
+    },
+    {
+      "kernel": "softmax_kernel_8",
+      "op": "softmax",
+      "start_time": 0.03204,
+      "end_time": 0.03365,
+      "duration": 0.00161
+    }
+  ],
+  [
+    {
+      "kernel": "depthwise_kernel_0",
+      "op": "depthwise",
+      "start_time": 0.0,
+      "end_time": 0.00919,
+      "duration": 0.00919
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00919,
+      "end_time": 0.01473,
+      "duration": 0.00554
+    },
+    {
+      "kernel": "conv_kernel_2",
+      "op": "conv",
+      "start_time": 0.01473,
+      "end_time": 0.02271,
+      "duration": 0.00798
+    },
+    {
+      "kernel": "batchnorm_kernel_3",
+      "op": "batchnorm",
+      "start_time": 0.02271,
+      "end_time": 0.02438,
+      "duration": 0.00167
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.02438,
+      "end_time": 0.03143,
+      "duration": 0.00705
+    },
+    {
+      "kernel": "pool_kernel_5",
+      "op": "pool",
+      "start_time": 0.03143,
+      "end_time": 0.03316,
+      "duration": 0.00173
+    },
+    {
+      "kernel": "flatten_kernel_6",
+      "op": "flatten",
+      "start_time": 0.03316,
+      "end_time": 0.04295,
+      "duration": 0.00979
+    },
+    {
+      "kernel": "fc_kernel_7",
+      "op": "fc",
+      "start_time": 0.04295,
+      "end_time": 0.04596,
+      "duration": 0.00301
+    },
+    {
+      "kernel": "softmax_kernel_8",
+      "op": "softmax",
+      "start_time": 0.04596,
+      "end_time": 0.04781,
+      "duration": 0.00185
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00843,
+      "duration": 0.00843
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00843,
+      "end_time": 0.01739,
+      "duration": 0.00896
+    },
+    {
+      "kernel": "pool_kernel_2",
+      "op": "pool",
+      "start_time": 0.01739,
+      "end_time": 0.02435,
+      "duration": 0.00696
+    },
+    {
+      "kernel": "fc_kernel_3",
+      "op": "fc",
+      "start_time": 0.02435,
+      "end_time": 0.02765,
+      "duration": 0.0033
+    },
+    {
+      "kernel": "dropout_kernel_4",
+      "op": "dropout",
+      "start_time": 0.02765,
+      "end_time": 0.03174,
+      "duration": 0.00409
+    },
+    {
+      "kernel": "fc_kernel_5",
+      "op": "fc",
+      "start_time": 0.03174,
+      "end_time": 0.04134,
+      "duration": 0.0096
+    },
+    {
+      "kernel": "relu_kernel_6",
+      "op": "relu",
+      "start_time": 0.04134,
+      "end_time": 0.04369,
+      "duration": 0.00235
+    },
+    {
+      "kernel": "softmax_kernel_7",
+      "op": "softmax",
+      "start_time": 0.04369,
+      "end_time": 0.04601,
+      "duration": 0.00232
+    }
+  ],
+  [
+    {
+      "kernel": "gru_kernel_0",
+      "op": "gru",
+      "start_time": 0.0,
+      "end_time": 0.0016,
+      "duration": 0.0016
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.0016,
+      "end_time": 0.01041,
+      "duration": 0.00881
+    },
+    {
+      "kernel": "fc_kernel_2",
+      "op": "fc",
+      "start_time": 0.01041,
+      "end_time": 0.0149,
+      "duration": 0.00449
+    },
+    {
+      "kernel": "dropout_kernel_3",
+      "op": "dropout",
+      "start_time": 0.0149,
+      "end_time": 0.02212,
+      "duration": 0.00722
+    },
+    {
+      "kernel": "fc_kernel_4",
+      "op": "fc",
+      "start_time": 0.02212,
+      "end_time": 0.02579,
+      "duration": 0.00367
+    },
+    {
+      "kernel": "softmax_kernel_5",
+      "op": "softmax",
+      "start_time": 0.02579,
+      "end_time": 0.03385,
+      "duration": 0.00806
+    }
+  ],
+  [
+    {
+      "kernel": "lstm_kernel_0",
+      "op": "lstm",
+      "start_time": 0.0,
+      "end_time": 0.00216,
+      "duration": 0.00216
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00216,
+      "end_time": 0.00339,
+      "duration": 0.00123
+    },
+    {
+      "kernel": "fc_kernel_2",
+      "op": "fc",
+      "start_time": 0.00339,
+      "end_time": 0.00723,
+      "duration": 0.00384
+    },
+    {
+      "kernel": "relu_kernel_3",
+      "op": "relu",
+      "start_time": 0.00723,
+      "end_time": 0.01249,
+      "duration": 0.00526
+    },
+    {
+      "kernel": "fc_kernel_4",
+      "op": "fc",
+      "start_time": 0.01249,
+      "end_time": 0.01812,
+      "duration": 0.00563
+    },
+    {
+      "kernel": "softmax_kernel_5",
+      "op": "softmax",
+      "start_time": 0.01812,
+      "end_time": 0.02409,
+      "duration": 0.00597
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00277,
+      "duration": 0.00277
+    },
+    {
+      "kernel": "batchnorm_kernel_1",
+      "op": "batchnorm",
+      "start_time": 0.00277,
+      "end_time": 0.00791,
+      "duration": 0.00514
+    },
+    {
+      "kernel": "relu_kernel_2",
+      "op": "relu",
+      "start_time": 0.00791,
+      "end_time": 0.01569,
+      "duration": 0.00778
+    },
+    {
+      "kernel": "conv_kernel_3",
+      "op": "conv",
+      "start_time": 0.01569,
+      "end_time": 0.0194,
+      "duration": 0.00371
+    },
+    {
+      "kernel": "batchnorm_kernel_4",
+      "op": "batchnorm",
+      "start_time": 0.0194,
+      "end_time": 0.02852,
+      "duration": 0.00912
+    },
+    {
+      "kernel": "relu_kernel_5",
+      "op": "relu",
+      "start_time": 0.02852,
+      "end_time": 0.03438,
+      "duration": 0.00586
+    },
+    {
+      "kernel": "pool_kernel_6",
+      "op": "pool",
+      "start_time": 0.03438,
+      "end_time": 0.04385,
+      "duration": 0.00947
+    },
+    {
+      "kernel": "fc_kernel_7",
+      "op": "fc",
+      "start_time": 0.04385,
+      "end_time": 0.04518,
+      "duration": 0.00133
+    },
+    {
+      "kernel": "dropout_kernel_8",
+      "op": "dropout",
+      "start_time": 0.04518,
+      "end_time": 0.04917,
+      "duration": 0.00399
+    },
+    {
+      "kernel": "softmax_kernel_9",
+      "op": "softmax",
+      "start_time": 0.04917,
+      "end_time": 0.05638,
+      "duration": 0.00721
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00107,
+      "duration": 0.00107
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00107,
+      "end_time": 0.01063,
+      "duration": 0.00956
+    },
+    {
+      "kernel": "conv_kernel_2",
+      "op": "conv",
+      "start_time": 0.01063,
+      "end_time": 0.01489,
+      "duration": 0.00426
+    },
+    {
+      "kernel": "relu_kernel_3",
+      "op": "relu",
+      "start_time": 0.01489,
+      "end_time": 0.01791,
+      "duration": 0.00302
+    },
+    {
+      "kernel": "residual_kernel_4",
+      "op": "residual",
+      "start_time": 0.01791,
+      "end_time": 0.02501,
+      "duration": 0.0071
+    },
+    {
+      "kernel": "pool_kernel_5",
+      "op": "pool",
+      "start_time": 0.02501,
+      "end_time": 0.02984,
+      "duration": 0.00483
+    },
+    {
+      "kernel": "fc_kernel_6",
+      "op": "fc",
+      "start_time": 0.02984,
+      "end_time": 0.03427,
+      "duration": 0.00443
+    },
+    {
+      "kernel": "sigmoid_kernel_7",
+      "op": "sigmoid",
+      "start_time": 0.03427,
+      "end_time": 0.04007,
+      "duration": 0.0058
+    },
+    {
+      "kernel": "softmax_kernel_8",
+      "op": "softmax",
+      "start_time": 0.04007,
+      "end_time": 0.04471,
+      "duration": 0.00464
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00308,
+      "duration": 0.00308
+    },
+    {
+      "kernel": "batchnorm_kernel_1",
+      "op": "batchnorm",
+      "start_time": 0.00308,
+      "end_time": 0.00901,
+      "duration": 0.00593
+    },
+    {
+      "kernel": "relu_kernel_2",
+      "op": "relu",
+      "start_time": 0.00901,
+      "end_time": 0.01213,
+      "duration": 0.00312
+    },
+    {
+      "kernel": "conv_kernel_3",
+      "op": "conv",
+      "start_time": 0.01213,
+      "end_time": 0.01384,
+      "duration": 0.00171
+    },
+    {
+      "kernel": "batchnorm_kernel_4",
+      "op": "batchnorm",
+      "start_time": 0.01384,
+      "end_time": 0.01606,
+      "duration": 0.00222
+    },
+    {
+      "kernel": "relu_kernel_5",
+      "op": "relu",
+      "start_time": 0.01606,
+      "end_time": 0.02364,
+      "duration": 0.00758
+    },
+    {
+      "kernel": "pool_kernel_6",
+      "op": "pool",
+      "start_time": 0.02364,
+      "end_time": 0.03181,
+      "duration": 0.00817
+    },
+    {
+      "kernel": "dropout_kernel_7",
+      "op": "dropout",
+      "start_time": 0.03181,
+      "end_time": 0.03881,
+      "duration": 0.007
+    },
+    {
+      "kernel": "flatten_kernel_8",
+      "op": "flatten",
+      "start_time": 0.03881,
+      "end_time": 0.04388,
+      "duration": 0.00507
+    },
+    {
+      "kernel": "fc_kernel_9",
+      "op": "fc",
+      "start_time": 0.04388,
+      "end_time": 0.05318,
+      "duration": 0.0093
+    },
+    {
+      "kernel": "fc_kernel_10",
+      "op": "fc",
+      "start_time": 0.05318,
+      "end_time": 0.05599,
+      "duration": 0.00281
+    },
+    {
+      "kernel": "softmax_kernel_11",
+      "op": "softmax",
+      "start_time": 0.05599,
+      "end_time": 0.06484,
+      "duration": 0.00885
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00191,
+      "duration": 0.00191
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00191,
+      "end_time": 0.00474,
+      "duration": 0.00283
+    },
+    {
+      "kernel": "residual_kernel_2",
+      "op": "residual",
+      "start_time": 0.00474,
+      "end_time": 0.01455,
+      "duration": 0.00981
+    },
+    {
+      "kernel": "conv_kernel_3",
+      "op": "conv",
+      "start_time": 0.01455,
+      "end_time": 0.01836,
+      "duration": 0.00381
+    },
+    {
+      "kernel": "batchnorm_kernel_4",
+      "op": "batchnorm",
+      "start_time": 0.01836,
+      "end_time": 0.02068,
+      "duration": 0.00232
+    },
+    {
+      "kernel": "relu_kernel_5",
+      "op": "relu",
+      "start_time": 0.02068,
+      "end_time": 0.02855,
+      "duration": 0.00787
+    },
+    {
+      "kernel": "residual_kernel_6",
+      "op": "residual",
+      "start_time": 0.02855,
+      "end_time": 0.03314,
+      "duration": 0.00459
+    },
+    {
+      "kernel": "pool_kernel_7",
+      "op": "pool",
+      "start_time": 0.03314,
+      "end_time": 0.03692,
+      "duration": 0.00378
+    },
+    {
+      "kernel": "fc_kernel_8",
+      "op": "fc",
+      "start_time": 0.03692,
+      "end_time": 0.04186,
+      "duration": 0.00494
+    },
+    {
+      "kernel": "softmax_kernel_9",
+      "op": "softmax",
+      "start_time": 0.04186,
+      "end_time": 0.0454,
+      "duration": 0.00354
+    }
+  ],
+  [
+    {
+      "kernel": "depthwise_kernel_0",
+      "op": "depthwise",
+      "start_time": 0.0,
+      "end_time": 0.00188,
+      "duration": 0.00188
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00188,
+      "end_time": 0.00691,
+      "duration": 0.00503
+    },
+    {
+      "kernel": "conv_kernel_2",
+      "op": "conv",
+      "start_time": 0.00691,
+      "end_time": 0.00928,
+      "duration": 0.00237
+    },
+    {
+      "kernel": "batchnorm_kernel_3",
+      "op": "batchnorm",
+      "start_time": 0.00928,
+      "end_time": 0.019,
+      "duration": 0.00972
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.019,
+      "end_time": 0.02313,
+      "duration": 0.00413
+    },
+    {
+      "kernel": "depthwise_kernel_5",
+      "op": "depthwise",
+      "start_time": 0.02313,
+      "end_time": 0.02989,
+      "duration": 0.00676
+    },
+    {
+      "kernel": "relu_kernel_6",
+      "op": "relu",
+      "start_time": 0.02989,
+      "end_time": 0.03352,
+      "duration": 0.00363
+    },
+    {
+      "kernel": "pool_kernel_7",
+      "op": "pool",
+      "start_time": 0.03352,
+      "end_time": 0.03821,
+      "duration": 0.00469
+    },
+    {
+      "kernel": "fc_kernel_8",
+      "op": "fc",
+      "start_time": 0.03821,
+      "end_time": 0.04055,
+      "duration": 0.00234
+    },
+    {
+      "kernel": "softmax_kernel_9",
+      "op": "softmax",
+      "start_time": 0.04055,
+      "end_time": 0.04358,
+      "duration": 0.00303
+    }
+  ],
+  [
+    {
+      "kernel": "mobilenet_kernel_0",
+      "op": "mobilenet",
+      "start_time": 0.0,
+      "end_time": 0.00356,
+      "duration": 0.00356
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00356,
+      "end_time": 0.0079,
+      "duration": 0.00434
+    },
+    {
+      "kernel": "batchnorm_kernel_2",
+      "op": "batchnorm",
+      "start_time": 0.0079,
+      "end_time": 0.01559,
+      "duration": 0.00769
+    },
+    {
+      "kernel": "pool_kernel_3",
+      "op": "pool",
+      "start_time": 0.01559,
+      "end_time": 0.02167,
+      "duration": 0.00608
+    },
+    {
+      "kernel": "dropout_kernel_4",
+      "op": "dropout",
+      "start_time": 0.02167,
+      "end_time": 0.02851,
+      "duration": 0.00684
+    },
+    {
+      "kernel": "fc_kernel_5",
+      "op": "fc",
+      "start_time": 0.02851,
+      "end_time": 0.03838,
+      "duration": 0.00987
+    },
+    {
+      "kernel": "softmax_kernel_6",
+      "op": "softmax",
+      "start_time": 0.03838,
+      "end_time": 0.04372,
+      "duration": 0.00534
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00933,
+      "duration": 0.00933
+    },
+    {
+      "kernel": "batchnorm_kernel_1",
+      "op": "batchnorm",
+      "start_time": 0.00933,
+      "end_time": 0.01486,
+      "duration": 0.00553
+    },
+    {
+      "kernel": "relu_kernel_2",
+      "op": "relu",
+      "start_time": 0.01486,
+      "end_time": 0.01704,
+      "duration": 0.00218
+    },
+    {
+      "kernel": "conv_kernel_3",
+      "op": "conv",
+      "start_time": 0.01704,
+      "end_time": 0.02476,
+      "duration": 0.00772
+    },
+    {
+      "kernel": "batchnorm_kernel_4",
+      "op": "batchnorm",
+      "start_time": 0.02476,
+      "end_time": 0.02654,
+      "duration": 0.00178
+    },
+    {
+      "kernel": "relu_kernel_5",
+      "op": "relu",
+      "start_time": 0.02654,
+      "end_time": 0.02795,
+      "duration": 0.00141
+    },
+    {
+      "kernel": "pool_kernel_6",
+      "op": "pool",
+      "start_time": 0.02795,
+      "end_time": 0.03706,
+      "duration": 0.00911
+    },
+    {
+      "kernel": "conv_kernel_7",
+      "op": "conv",
+      "start_time": 0.03706,
+      "end_time": 0.03909,
+      "duration": 0.00203
+    },
+    {
+      "kernel": "relu_kernel_8",
+      "op": "relu",
+      "start_time": 0.03909,
+      "end_time": 0.04569,
+      "duration": 0.0066
+    },
+    {
+      "kernel": "flatten_kernel_9",
+      "op": "flatten",
+      "start_time": 0.04569,
+      "end_time": 0.05073,
+      "duration": 0.00504
+    },
+    {
+      "kernel": "fc_kernel_10",
+      "op": "fc",
+      "start_time": 0.05073,
+      "end_time": 0.0524,
+      "duration": 0.00167
+    },
+    {
+      "kernel": "softmax_kernel_11",
+      "op": "softmax",
+      "start_time": 0.0524,
+      "end_time": 0.0592,
+      "duration": 0.0068
+    }
+  ],
+  [
+    {
+      "kernel": "fc_kernel_0",
+      "op": "fc",
+      "start_time": 0.0,
+      "end_time": 0.00228,
+      "duration": 0.00228
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00228,
+      "end_time": 0.00744,
+      "duration": 0.00516
+    },
+    {
+      "kernel": "dropout_kernel_2",
+      "op": "dropout",
+      "start_time": 0.00744,
+      "end_time": 0.00856,
+      "duration": 0.00112
+    },
+    {
+      "kernel": "fc_kernel_3",
+      "op": "fc",
+      "start_time": 0.00856,
+      "end_time": 0.01345,
+      "duration": 0.00489
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.01345,
+      "end_time": 0.01579,
+      "duration": 0.00234
+    },
+    {
+      "kernel": "dropout_kernel_5",
+      "op": "dropout",
+      "start_time": 0.01579,
+      "end_time": 0.01936,
+      "duration": 0.00357
+    },
+    {
+      "kernel": "fc_kernel_6",
+      "op": "fc",
+      "start_time": 0.01936,
+      "end_time": 0.02815,
+      "duration": 0.00879
+    },
+    {
+      "kernel": "softmax_kernel_7",
+      "op": "softmax",
+      "start_time": 0.02815,
+      "end_time": 0.03156,
+      "duration": 0.00341
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00321,
+      "duration": 0.00321
+    },
+    {
+      "kernel": "batchnorm_kernel_1",
+      "op": "batchnorm",
+      "start_time": 0.00321,
+      "end_time": 0.00865,
+      "duration": 0.00544
+    },
+    {
+      "kernel": "relu_kernel_2",
+      "op": "relu",
+      "start_time": 0.00865,
+      "end_time": 0.01847,
+      "duration": 0.00982
+    },
+    {
+      "kernel": "pool_kernel_3",
+      "op": "pool",
+      "start_time": 0.01847,
+      "end_time": 0.02409,
+      "duration": 0.00562
+    },
+    {
+      "kernel": "lstm_kernel_4",
+      "op": "lstm",
+      "start_time": 0.02409,
+      "end_time": 0.0337,
+      "duration": 0.00961
+    },
+    {
+      "kernel": "fc_kernel_5",
+      "op": "fc",
+      "start_time": 0.0337,
+      "end_time": 0.03508,
+      "duration": 0.00138
+    },
+    {
+      "kernel": "softmax_kernel_6",
+      "op": "softmax",
+      "start_time": 0.03508,
+      "end_time": 0.03952,
+      "duration": 0.00444
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00326,
+      "duration": 0.00326
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00326,
+      "end_time": 0.00707,
+      "duration": 0.00381
+    },
+    {
+      "kernel": "conv_kernel_2",
+      "op": "conv",
+      "start_time": 0.00707,
+      "end_time": 0.01397,
+      "duration": 0.0069
+    },
+    {
+      "kernel": "relu_kernel_3",
+      "op": "relu",
+      "start_time": 0.01397,
+      "end_time": 0.02208,
+      "duration": 0.00811
+    },
+    {
+      "kernel": "pool_kernel_4",
+      "op": "pool",
+      "start_time": 0.02208,
+      "end_time": 0.03132,
+      "duration": 0.00924
+    },
+    {
+      "kernel": "conv_kernel_5",
+      "op": "conv",
+      "start_time": 0.03132,
+      "end_time": 0.0389,
+      "duration": 0.00758
+    },
+    {
+      "kernel": "relu_kernel_6",
+      "op": "relu",
+      "start_time": 0.0389,
+      "end_time": 0.04012,
+      "duration": 0.00122
+    },
+    {
+      "kernel": "pool_kernel_7",
+      "op": "pool",
+      "start_time": 0.04012,
+      "end_time": 0.04987,
+      "duration": 0.00975
+    },
+    {
+      "kernel": "fc_kernel_8",
+      "op": "fc",
+      "start_time": 0.04987,
+      "end_time": 0.05962,
+      "duration": 0.00975
+    },
+    {
+      "kernel": "softmax_kernel_9",
+      "op": "softmax",
+      "start_time": 0.05962,
+      "end_time": 0.06906,
+      "duration": 0.00944
+    }
+  ],
+  [
+    {
+      "kernel": "gru_kernel_0",
+      "op": "gru",
+      "start_time": 0.0,
+      "end_time": 0.00355,
+      "duration": 0.00355
+    },
+    {
+      "kernel": "dropout_kernel_1",
+      "op": "dropout",
+      "start_time": 0.00355,
+      "end_time": 0.01294,
+      "duration": 0.00939
+    },
+    {
+      "kernel": "fc_kernel_2",
+      "op": "fc",
+      "start_time": 0.01294,
+      "end_time": 0.01784,
+      "duration": 0.0049
+    },
+    {
+      "kernel": "relu_kernel_3",
+      "op": "relu",
+      "start_time": 0.01784,
+      "end_time": 0.02403,
+      "duration": 0.00619
+    },
+    {
+      "kernel": "fc_kernel_4",
+      "op": "fc",
+      "start_time": 0.02403,
+      "end_time": 0.02619,
+      "duration": 0.00216
+    },
+    {
+      "kernel": "softmax_kernel_5",
+      "op": "softmax",
+      "start_time": 0.02619,
+      "end_time": 0.03217,
+      "duration": 0.00598
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00904,
+      "duration": 0.00904
+    },
+    {
+      "kernel": "batchnorm_kernel_1",
+      "op": "batchnorm",
+      "start_time": 0.00904,
+      "end_time": 0.01484,
+      "duration": 0.0058
+    },
+    {
+      "kernel": "relu_kernel_2",
+      "op": "relu",
+      "start_time": 0.01484,
+      "end_time": 0.02089,
+      "duration": 0.00605
+    },
+    {
+      "kernel": "residual_kernel_3",
+      "op": "residual",
+      "start_time": 0.02089,
+      "end_time": 0.02559,
+      "duration": 0.0047
+    },
+    {
+      "kernel": "conv_kernel_4",
+      "op": "conv",
+      "start_time": 0.02559,
+      "end_time": 0.02739,
+      "duration": 0.0018
+    },
+    {
+      "kernel": "batchnorm_kernel_5",
+      "op": "batchnorm",
+      "start_time": 0.02739,
+      "end_time": 0.03052,
+      "duration": 0.00313
+    },
+    {
+      "kernel": "relu_kernel_6",
+      "op": "relu",
+      "start_time": 0.03052,
+      "end_time": 0.03997,
+      "duration": 0.00945
+    },
+    {
+      "kernel": "residual_kernel_7",
+      "op": "residual",
+      "start_time": 0.03997,
+      "end_time": 0.04579,
+      "duration": 0.00582
+    },
+    {
+      "kernel": "pool_kernel_8",
+      "op": "pool",
+      "start_time": 0.04579,
+      "end_time": 0.05271,
+      "duration": 0.00692
+    },
+    {
+      "kernel": "fc_kernel_9",
+      "op": "fc",
+      "start_time": 0.05271,
+      "end_time": 0.05917,
+      "duration": 0.00646
+    },
+    {
+      "kernel": "dropout_kernel_10",
+      "op": "dropout",
+      "start_time": 0.05917,
+      "end_time": 0.06888,
+      "duration": 0.00971
+    },
+    {
+      "kernel": "softmax_kernel_11",
+      "op": "softmax",
+      "start_time": 0.06888,
+      "end_time": 0.07585,
+      "duration": 0.00697
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00259,
+      "duration": 0.00259
+    },
+    {
+      "kernel": "batchnorm_kernel_1",
+      "op": "batchnorm",
+      "start_time": 0.00259,
+      "end_time": 0.00399,
+      "duration": 0.0014
+    },
+    {
+      "kernel": "relu_kernel_2",
+      "op": "relu",
+      "start_time": 0.00399,
+      "end_time": 0.0054,
+      "duration": 0.00141
+    },
+    {
+      "kernel": "conv_kernel_3",
+      "op": "conv",
+      "start_time": 0.0054,
+      "end_time": 0.01063,
+      "duration": 0.00523
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.01063,
+      "end_time": 0.0126,
+      "duration": 0.00197
+    },
+    {
+      "kernel": "pool_kernel_5",
+      "op": "pool",
+      "start_time": 0.0126,
+      "end_time": 0.01858,
+      "duration": 0.00598
+    },
+    {
+      "kernel": "dropout_kernel_6",
+      "op": "dropout",
+      "start_time": 0.01858,
+      "end_time": 0.02768,
+      "duration": 0.0091
+    },
+    {
+      "kernel": "fc_kernel_7",
+      "op": "fc",
+      "start_time": 0.02768,
+      "end_time": 0.03103,
+      "duration": 0.00335
+    },
+    {
+      "kernel": "fc_kernel_8",
+      "op": "fc",
+      "start_time": 0.03103,
+      "end_time": 0.03371,
+      "duration": 0.00268
+    },
+    {
+      "kernel": "softmax_kernel_9",
+      "op": "softmax",
+      "start_time": 0.03371,
+      "end_time": 0.03924,
+      "duration": 0.00553
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.004,
+      "duration": 0.004
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.004,
+      "end_time": 0.00986,
+      "duration": 0.00586
+    },
+    {
+      "kernel": "residual_kernel_2",
+      "op": "residual",
+      "start_time": 0.00986,
+      "end_time": 0.01089,
+      "duration": 0.00103
+    },
+    {
+      "kernel": "conv_kernel_3",
+      "op": "conv",
+      "start_time": 0.01089,
+      "end_time": 0.01601,
+      "duration": 0.00512
+    },
+    {
+      "kernel": "batchnorm_kernel_4",
+      "op": "batchnorm",
+      "start_time": 0.01601,
+      "end_time": 0.02208,
+      "duration": 0.00607
+    },
+    {
+      "kernel": "relu_kernel_5",
+      "op": "relu",
+      "start_time": 0.02208,
+      "end_time": 0.02943,
+      "duration": 0.00735
+    },
+    {
+      "kernel": "residual_kernel_6",
+      "op": "residual",
+      "start_time": 0.02943,
+      "end_time": 0.03306,
+      "duration": 0.00363
+    },
+    {
+      "kernel": "pool_kernel_7",
+      "op": "pool",
+      "start_time": 0.03306,
+      "end_time": 0.04215,
+      "duration": 0.00909
+    },
+    {
+      "kernel": "fc_kernel_8",
+      "op": "fc",
+      "start_time": 0.04215,
+      "end_time": 0.04853,
+      "duration": 0.00638
+    },
+    {
+      "kernel": "dropout_kernel_9",
+      "op": "dropout",
+      "start_time": 0.04853,
+      "end_time": 0.05431,
+      "duration": 0.00578
+    },
+    {
+      "kernel": "softmax_kernel_10",
+      "op": "softmax",
+      "start_time": 0.05431,
+      "end_time": 0.06213,
+      "duration": 0.00782
+    }
+  ],
+  [
+    {
+      "kernel": "depthwise_kernel_0",
+      "op": "depthwise",
+      "start_time": 0.0,
+      "end_time": 0.00509,
+      "duration": 0.00509
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00509,
+      "end_time": 0.00688,
+      "duration": 0.00179
+    },
+    {
+      "kernel": "conv_kernel_2",
+      "op": "conv",
+      "start_time": 0.00688,
+      "end_time": 0.01214,
+      "duration": 0.00526
+    },
+    {
+      "kernel": "batchnorm_kernel_3",
+      "op": "batchnorm",
+      "start_time": 0.01214,
+      "end_time": 0.01449,
+      "duration": 0.00235
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.01449,
+      "end_time": 0.01879,
+      "duration": 0.0043
+    },
+    {
+      "kernel": "pool_kernel_5",
+      "op": "pool",
+      "start_time": 0.01879,
+      "end_time": 0.02344,
+      "duration": 0.00465
+    },
+    {
+      "kernel": "dropout_kernel_6",
+      "op": "dropout",
+      "start_time": 0.02344,
+      "end_time": 0.02634,
+      "duration": 0.0029
+    },
+    {
+      "kernel": "fc_kernel_7",
+      "op": "fc",
+      "start_time": 0.02634,
+      "end_time": 0.03043,
+      "duration": 0.00409
+    },
+    {
+      "kernel": "softmax_kernel_8",
+      "op": "softmax",
+      "start_time": 0.03043,
+      "end_time": 0.03952,
+      "duration": 0.00909
+    }
+  ],
+  [
+    {
+      "kernel": "mobilenet_kernel_0",
+      "op": "mobilenet",
+      "start_time": 0.0,
+      "end_time": 0.00955,
+      "duration": 0.00955
+    },
+    {
+      "kernel": "batchnorm_kernel_1",
+      "op": "batchnorm",
+      "start_time": 0.00955,
+      "end_time": 0.01505,
+      "duration": 0.0055
+    },
+    {
+      "kernel": "relu_kernel_2",
+      "op": "relu",
+      "start_time": 0.01505,
+      "end_time": 0.01847,
+      "duration": 0.00342
+    },
+    {
+      "kernel": "pool_kernel_3",
+      "op": "pool",
+      "start_time": 0.01847,
+      "end_time": 0.02466,
+      "duration": 0.00619
+    },
+    {
+      "kernel": "fc_kernel_4",
+      "op": "fc",
+      "start_time": 0.02466,
+      "end_time": 0.02611,
+      "duration": 0.00145
+    },
+    {
+      "kernel": "relu_kernel_5",
+      "op": "relu",
+      "start_time": 0.02611,
+      "end_time": 0.03013,
+      "duration": 0.00402
+    },
+    {
+      "kernel": "dropout_kernel_6",
+      "op": "dropout",
+      "start_time": 0.03013,
+      "end_time": 0.03779,
+      "duration": 0.00766
+    },
+    {
+      "kernel": "softmax_kernel_7",
+      "op": "softmax",
+      "start_time": 0.03779,
+      "end_time": 0.04752,
+      "duration": 0.00973
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00672,
+      "duration": 0.00672
+    },
+    {
+      "kernel": "batchnorm_kernel_1",
+      "op": "batchnorm",
+      "start_time": 0.00672,
+      "end_time": 0.00959,
+      "duration": 0.00287
+    },
+    {
+      "kernel": "relu_kernel_2",
+      "op": "relu",
+      "start_time": 0.00959,
+      "end_time": 0.01248,
+      "duration": 0.00289
+    },
+    {
+      "kernel": "conv_kernel_3",
+      "op": "conv",
+      "start_time": 0.01248,
+      "end_time": 0.0143,
+      "duration": 0.00182
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.0143,
+      "end_time": 0.02376,
+      "duration": 0.00946
+    },
+    {
+      "kernel": "pool_kernel_5",
+      "op": "pool",
+      "start_time": 0.02376,
+      "end_time": 0.02872,
+      "duration": 0.00496
+    },
+    {
+      "kernel": "conv_kernel_6",
+      "op": "conv",
+      "start_time": 0.02872,
+      "end_time": 0.0367,
+      "duration": 0.00798
+    },
+    {
+      "kernel": "batchnorm_kernel_7",
+      "op": "batchnorm",
+      "start_time": 0.0367,
+      "end_time": 0.0464,
+      "duration": 0.0097
+    },
+    {
+      "kernel": "relu_kernel_8",
+      "op": "relu",
+      "start_time": 0.0464,
+      "end_time": 0.04931,
+      "duration": 0.00291
+    },
+    {
+      "kernel": "fc_kernel_9",
+      "op": "fc",
+      "start_time": 0.04931,
+      "end_time": 0.05577,
+      "duration": 0.00646
+    },
+    {
+      "kernel": "softmax_kernel_10",
+      "op": "softmax",
+      "start_time": 0.05577,
+      "end_time": 0.06434,
+      "duration": 0.00857
+    }
+  ],
+  [
+    {
+      "kernel": "fc_kernel_0",
+      "op": "fc",
+      "start_time": 0.0,
+      "end_time": 0.00383,
+      "duration": 0.00383
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00383,
+      "end_time": 0.01335,
+      "duration": 0.00952
+    },
+    {
+      "kernel": "dropout_kernel_2",
+      "op": "dropout",
+      "start_time": 0.01335,
+      "end_time": 0.01707,
+      "duration": 0.00372
+    },
+    {
+      "kernel": "fc_kernel_3",
+      "op": "fc",
+      "start_time": 0.01707,
+      "end_time": 0.02186,
+      "duration": 0.00479
+    },
+    {
+      "kernel": "relu_kernel_4",
+      "op": "relu",
+      "start_time": 0.02186,
+      "end_time": 0.02525,
+      "duration": 0.00339
+    },
+    {
+      "kernel": "fc_kernel_5",
+      "op": "fc",
+      "start_time": 0.02525,
+      "end_time": 0.02775,
+      "duration": 0.0025
+    },
+    {
+      "kernel": "dropout_kernel_6",
+      "op": "dropout",
+      "start_time": 0.02775,
+      "end_time": 0.03614,
+      "duration": 0.00839
+    },
+    {
+      "kernel": "fc_kernel_7",
+      "op": "fc",
+      "start_time": 0.03614,
+      "end_time": 0.04146,
+      "duration": 0.00532
+    },
+    {
+      "kernel": "softmax_kernel_8",
+      "op": "softmax",
+      "start_time": 0.04146,
+      "end_time": 0.04429,
+      "duration": 0.00283
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00852,
+      "duration": 0.00852
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00852,
+      "end_time": 0.01648,
+      "duration": 0.00796
+    },
+    {
+      "kernel": "pool_kernel_2",
+      "op": "pool",
+      "start_time": 0.01648,
+      "end_time": 0.02481,
+      "duration": 0.00833
+    },
+    {
+      "kernel": "lstm_kernel_3",
+      "op": "lstm",
+      "start_time": 0.02481,
+      "end_time": 0.0315,
+      "duration": 0.00669
+    },
+    {
+      "kernel": "dropout_kernel_4",
+      "op": "dropout",
+      "start_time": 0.0315,
+      "end_time": 0.03636,
+      "duration": 0.00486
+    },
+    {
+      "kernel": "fc_kernel_5",
+      "op": "fc",
+      "start_time": 0.03636,
+      "end_time": 0.04031,
+      "duration": 0.00395
+    },
+    {
+      "kernel": "softmax_kernel_6",
+      "op": "softmax",
+      "start_time": 0.04031,
+      "end_time": 0.04511,
+      "duration": 0.0048
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00713,
+      "duration": 0.00713
+    },
+    {
+      "kernel": "relu_kernel_1",
+      "op": "relu",
+      "start_time": 0.00713,
+      "end_time": 0.01412,
+      "duration": 0.00699
+    },
+    {
+      "kernel": "conv_kernel_2",
+      "op": "conv",
+      "start_time": 0.01412,
+      "end_time": 0.02154,
+      "duration": 0.00742
+    },
+    {
+      "kernel": "relu_kernel_3",
+      "op": "relu",
+      "start_time": 0.02154,
+      "end_time": 0.02391,
+      "duration": 0.00237
+    },
+    {
+      "kernel": "pool_kernel_4",
+      "op": "pool",
+      "start_time": 0.02391,
+      "end_time": 0.02903,
+      "duration": 0.00512
+    },
+    {
+      "kernel": "conv_kernel_5",
+      "op": "conv",
+      "start_time": 0.02903,
+      "end_time": 0.03703,
+      "duration": 0.008
+    },
+    {
+      "kernel": "batchnorm_kernel_6",
+      "op": "batchnorm",
+      "start_time": 0.03703,
+      "end_time": 0.03813,
+      "duration": 0.0011
+    },
+    {
+      "kernel": "relu_kernel_7",
+      "op": "relu",
+      "start_time": 0.03813,
+      "end_time": 0.04373,
+      "duration": 0.0056
+    },
+    {
+      "kernel": "fc_kernel_8",
+      "op": "fc",
+      "start_time": 0.04373,
+      "end_time": 0.0472,
+      "duration": 0.00347
+    },
+    {
+      "kernel": "fc_kernel_9",
+      "op": "fc",
+      "start_time": 0.0472,
+      "end_time": 0.05012,
+      "duration": 0.00292
+    },
+    {
+      "kernel": "softmax_kernel_10",
+      "op": "softmax",
+      "start_time": 0.05012,
+      "end_time": 0.05984,
+      "duration": 0.00972
+    }
+  ],
+  [
+    {
+      "kernel": "gru_kernel_0",
+      "op": "gru",
+      "start_time": 0.0,
+      "end_time": 0.009,
+      "duration": 0.009
+    },
+    {
+      "kernel": "dropout_kernel_1",
+      "op": "dropout",
+      "start_time": 0.009,
+      "end_time": 0.01619,
+      "duration": 0.00719
+    },
+    {
+      "kernel": "fc_kernel_2",
+      "op": "fc",
+      "start_time": 0.01619,
+      "end_time": 0.01871,
+      "duration": 0.00252
+    },
+    {
+      "kernel": "relu_kernel_3",
+      "op": "relu",
+      "start_time": 0.01871,
+      "end_time": 0.02113,
+      "duration": 0.00242
+    },
+    {
+      "kernel": "fc_kernel_4",
+      "op": "fc",
+      "start_time": 0.02113,
+      "end_time": 0.02466,
+      "duration": 0.00353
+    },
+    {
+      "kernel": "dropout_kernel_5",
+      "op": "dropout",
+      "start_time": 0.02466,
+      "end_time": 0.02736,
+      "duration": 0.0027
+    },
+    {
+      "kernel": "fc_kernel_6",
+      "op": "fc",
+      "start_time": 0.02736,
+      "end_time": 0.03335,
+      "duration": 0.00599
+    },
+    {
+      "kernel": "softmax_kernel_7",
+      "op": "softmax",
+      "start_time": 0.03335,
+      "end_time": 0.03951,
+      "duration": 0.00616
+    }
+  ],
+  [
+    {
+      "kernel": "conv_kernel_0",
+      "op": "conv",
+      "start_time": 0.0,
+      "end_time": 0.00524,
+      "duration": 0.00524
+    },
+    {
+      "kernel": "batchnorm_kernel_1",
+      "op": "batchnorm",
+      "start_time": 0.00524,
+      "end_time": 0.01363,
+      "duration": 0.00839
+    },
+    {
+      "kernel": "relu_kernel_2",
+      "op": "relu",
+      "start_time": 0.01363,
+      "end_time": 0.01624,
+      "duration": 0.00261
+    },
+    {
+      "kernel": "residual_kernel_3",
+      "op": "residual",
+      "start_time": 0.01624,
+      "end_time": 0.02042,
+      "duration": 0.00418
+    },
+    {
+      "kernel": "conv_kernel_4",
+      "op": "conv",
+      "start_time": 0.02042,
+      "end_time": 0.02931,
+      "duration": 0.00889
+    },
+    {
+      "kernel": "batchnorm_kernel_5",
+      "op": "batchnorm",
+      "start_time": 0.02931,
+      "end_time": 0.03312,
+      "duration": 0.00381
+    },
+    {
+      "kernel": "relu_kernel_6",
+      "op": "relu",
+      "start_time": 0.03312,
+      "end_time": 0.04177,
+      "duration": 0.00865
+    },
+    {
+      "kernel": "residual_kernel_7",
+      "op": "residual",
+      "start_time": 0.04177,
+      "end_time": 0.04809,
+      "duration": 0.00632
+    },
+    {
+      "kernel": "pool_kernel_8",
+      "op": "pool",
+      "start_time": 0.04809,
+      "end_time": 0.05283,
+      "duration": 0.00474
+    },
+    {
+      "kernel": "fc_kernel_9",
+      "op": "fc",
+      "start_time": 0.05283,
+      "end_time": 0.05681,
+      "duration": 0.00398
+    },
+    {
+      "kernel": "dropout_kernel_10",
+      "op": "dropout",
+      "start_time": 0.05681,
+      "end_time": 0.06389,
+      "duration": 0.00708
+    },
+    {
+      "kernel": "softmax_kernel_11",
+      "op": "softmax",
+      "start_time": 0.06389,
+      "end_time": 0.07126,
+      "duration": 0.00737
+    }
+  ]
+]

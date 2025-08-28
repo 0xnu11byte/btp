@@ -1,0 +1,295 @@
+[
+  {
+    "id": "model_01",
+    "layers": [
+      {
+        "type": "conv"
+      },
+      {
+        "type": "relu"
+      },
+      {
+        "type": "pool"
+      },
+      {
+        "type": "conv"
+      },
+      {
+        "type": "relu"
+      },
+      {
+        "type": "pool"
+      },
+      {
+        "type": "flatten"
+      },
+      {
+        "type": "fc"
+      },
+      {
+        "type": "softmax"
+      }
+    ]
+  },
+  {
+    "id": "model_02",
+    "layers": [
+      {
+        "type": "conv"
+      },
+      {
+        "type": "batchnorm"
+      },
+      {
+        "type": "relu"
+      },
+      {
+        "type": "conv"
+      },
+      {
+        "type": "batchnorm"
+      },
+      {
+        "type": "relu"
+      },
+      {
+        "type": "pool"
+      },
+      {
+        "type": "flatten"
+      },
+      {
+        "type": "fc"
+      },
+      {
+        "type": "softmax"
+      }
+    ]
+  },
+  {
+    "id": "model_03",
+    "layers": [
+      {
+        "type": "conv"
+      },
+      {
+        "type": "relu"
+      },
+      {
+        "type": "pool"
+      },
+      {
+        "type": "fc"
+      },
+      {
+        "type": "relu"
+      },
+      {
+        "type": "fc"
+      },
+      {
+        "type": "softmax"
+      }
+    ]
+  },
+  {
+    "id": "model_04",
+    "layers": [
+      {
+        "type": "conv"
+      },
+      {
+        "type": "relu"
+      },
+      {
+        "type": "residual"
+      },
+      {
+        "type": "conv"
+      },
+      {
+        "type": "relu"
+      },
+      {
+        "type": "residual"
+      },
+      {
+        "type": "pool"
+      },
+      {
+        "type": "fc"
+      },
+      {
+        "type": "softmax"
+      }
+    ]
+  },
+  {
+    "id": "model_05",
+    "layers": [
+      {
+        "type": "mobilenet"
+      },
+      {
+        "type": "relu"
+      },
+      {
+        "type": "pool"
+      },
+      {
+        "type": "flatten"
+      },
+      {
+        "type": "fc"
+      },
+      {
+        "type": "softmax"
+      }
+    ]
+  },
+  {
+    "id": "model_06",
+    "layers": [
+      {
+        "type": "conv"
+      },
+      {
+        "type": "tanh"
+      },
+      {
+        "type": "pool"
+      },
+      {
+        "type": "fc"
+      },
+      {
+        "type": "sigmoid"
+      },
+      {
+        "type": "fc"
+      },
+      {
+        "type": "softmax"
+      }
+    ]
+  },
+  {
+    "id": "model_07",
+    "layers": [
+      {
+        "type": "conv"
+      },
+      {
+        "type": "relu"
+      },
+      {
+        "type": "dropout"
+      },
+      {
+        "type": "conv"
+      },
+      {
+        "type": "relu"
+      },
+      {
+        "type": "dropout"
+      },
+      {
+        "type": "pool"
+      },
+      {
+        "type": "fc"
+      },
+      {
+        "type": "softmax"
+      }
+    ]
+  },
+  {
+    "id": "model_08",
+    "layers": [
+      {
+        "type": "depthwise"
+      },
+      {
+        "type": "relu"
+      },
+      {
+        "type": "pool"
+      },
+      {
+        "type": "flatten"
+      },
+      {
+        "type": "fc"
+      },
+      {
+        "type": "softmax"
+      }
+    ]
+  },
+  {
+    "id": "model_09",
+    "layers": [
+      {
+        "type": "conv"
+      },
+      {
+        "type": "batchnorm"
+      },
+      {
+        "type": "relu"
+      },
+      {
+        "type": "depthwise"
+      },
+      {
+        "type": "relu"
+      },
+      {
+        "type": "pool"
+      },
+      {
+        "type": "flatten"
+      },
+      {
+        "type": "fc"
+      },
+      {
+        "type": "softmax"
+      }
+    ]
+  },
+  {
+    "id": "model_10",
+    "layers": [
+      {
+        "type": "conv"
+      },
+      {
+        "type": "relu"
+      },
+      {
+        "type": "conv"
+      },
+      {
+        "type": "relu"
+      },
+      {
+        "type": "pool"
+      },
+      {
+        "type": "conv"
+      },
+      {
+        "type": "relu"
+      },
+      {
+        "type": "fc"
+      },
+      {
+        "type": "softmax"
+      }
+    ]
+  }
+]
